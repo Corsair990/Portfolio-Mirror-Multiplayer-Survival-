@@ -1,0 +1,13 @@
+!/Assets/
+/Assets/*
+!/Assets/Game/
+/Assets/Game/*
+!/Assets/Game/Scripts/
+!/Assets.meta
+!/Assets/Game.meta
+!/
+!/*
+!Library/
+!Library/*
+!ProjectSettings/
+!ProjectSettings/*
